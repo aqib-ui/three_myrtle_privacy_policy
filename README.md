@@ -56,6 +56,11 @@ We may update this privacy policy from time to time. We will post the updated po
 
 By using Trillium Poker, you consent to this privacy policy and agree to its terms.
 
+## Account deletion
+
+Request deletion here: **https://maze-games.mazedigital.us/delete-account**  
+(also available at the site root: https://maze-games.mazedigital.us/)
+
 ## Contact Us
 
 If you have any questions about this privacy policy, please contact us at **support@mazedigital.us**.
